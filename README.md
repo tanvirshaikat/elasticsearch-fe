@@ -1,6 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ChromaticsAI Movie Database Frontend
+
+A modern, responsive Next.js frontend for the ChromaticsAI Movie Database API with real-time search capabilities.
+
+## Features
+
+- 🎬 **Universal Search**: Real-time search across movies and actors using Elasticsearch
+- 📱 **Responsive Design**: Mobile-first design with Tailwind CSS
+- ⚡ **Fast Performance**: Built with Next.js 15 and Turbopack
+- 🎭 **Detailed Pages**: Comprehensive movie and actor detail pages
+- 🔍 **Live Search Counters**: Shows real-time match counts for movies and actors
+- 🎨 **Professional UI**: Clean, modern interface with smooth transitions
+
+## Tech Stack
+
+- **Framework**: Next.js 15 with TypeScript
+- **Styling**: Tailwind CSS 4
+- **API**: ChromaticsAI Movie Database API (Elasticsearch backend)
+- **Port**: 5000
 
 ## Getting Started
+
+### Prerequisites
+
+Make sure the ChromaticsAI Movie Database API is running on `http://localhost:3000`
+
+### Installation
 
 First, run the development server:
 
